@@ -18,7 +18,6 @@ My interests lie in Applied AI and building products that drives impact. I enjoy
 
 • Have been taking part in many themes (Tech, Entrepreneurship, Independent community events, etc)
 
-## Tech Stack:
 
 ## Languages & Frameworks
 
