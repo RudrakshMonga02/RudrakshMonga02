@@ -1,16 +1,33 @@
-## Hi there 👋
+## Hey! I'm Rudraksh!
 
-<!--
-**RudrakshMonga02/RudrakshMonga02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd year BTech undergraduate ♦ Actively learning and building ♦ Exploring AI/ML 
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m Rudraksh, a 3rd year engineering student who enjoys exploring how AI and software systems work. I like learning through real projects, collaboration, and practical experimentation.
+
+My interests lie in Applied AI and building products that drives impact. I enjoy understanding how software works under the hood and improving my skills by participating in real-world development environments.
+
+## Experience
+
+• Top 10 at Google Gen AI Exchange Hackathon 
+
+• Built a Legal Document Demystifier project in a team aimed at making complex legal documents easier to understand.
+
+• Build an intelligent code visualisation tool "CodeNavigator" to help devs and beginners save time and efforts with large codebase understanding.
+
+• Have been taking part in many themes (Tech, Entrepreneurship, Independent community events, etc)
+
+## Tech Stack:
+
+## Languages & Frameworks
+
+Python • C++ • SQL • FastAPI • Langchain
+
+## Libraries
+
+Numpy • Pandas
+
+🔧 Tools
+
+Git • GitHub • Git Bash
