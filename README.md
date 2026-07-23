@@ -21,7 +21,7 @@ My interests lie in Applied AI and building products that drives impact. I enjoy
 
 ## Languages & Frameworks
 
-Python • C++ • SQL • FastAPI • Langchain
+Python • C++ • SQL • FastAPI • Langchain • Django
 
 ## Libraries
 
